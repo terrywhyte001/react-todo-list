@@ -1,4 +1,16 @@
-# Getting Started with Create React App
+# React Todo List Application
+
+A simple and elegant todo list application built with React and TypeScript. This project was created following the Web Dev Simplified tutorial to demonstrate fundamental React concepts including state management, event handling, and component composition.
+
+## Features
+
+- ✅ Add new todos
+- ✅ Mark todos as complete/incomplete
+- ✅ Delete todos
+- ✅ Clean and responsive design
+- ✅ TypeScript for type safety
+
+## Getting Started
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
